@@ -1,0 +1,15 @@
+{
+  "eventId": "EVT-08-business-alert-resolved-001",
+  "eventType": "business.alert.resolved",
+  "eventVersion": "1.0",
+  "occurredAt": "2026-08-11T03:30:00Z",
+  "correlationId": "COR-08-business-alert-resolved-001",
+  "source": "core-business",
+  "data": {
+    "alert_id": "ALT-001",
+    "resolution_status": "DONE",
+    "resolved_by": "operator",
+    "resolved_at": "2026-08-11T03:30:00Z",
+    "duration_ms": 480000
+  }
+}

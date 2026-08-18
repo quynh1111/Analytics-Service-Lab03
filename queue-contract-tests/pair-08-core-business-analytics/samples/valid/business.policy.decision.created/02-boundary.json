@@ -1,0 +1,19 @@
+{
+  "eventId": "EVT-08-business-policy-decision-created-001",
+  "eventType": "business.policy.decision.created",
+  "eventVersion": "1.0",
+  "occurredAt": "2026-08-11T03:23:10Z",
+  "correlationId": "COR-08-business-policy-decision-created-001",
+  "source": "core-business",
+  "data": {
+    "decision_id": "DEC-002",
+    "policy_id": "POL-001",
+    "policy_type": "ACCESS_POLICY",
+    "result": "DENY",
+    "reason": "Invalid permission",
+    "duration_ms": 0,
+    "location": "GATE-02",
+    "subject_type": "staff",
+    "decided_at": "2026-08-11T03:23:11Z"
+  }
+}

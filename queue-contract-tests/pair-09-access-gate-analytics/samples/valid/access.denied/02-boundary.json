@@ -1,0 +1,15 @@
+{
+  "eventId": "EVT-09-access-denied-001",
+  "eventType": "access.denied",
+  "eventVersion": "1.0",
+  "occurredAt": "2026-08-11T03:27:10Z",
+  "correlationId": "COR-09-access-denied-001",
+  "source": "access-gate",
+  "data": {
+    "gate_id": "GATE-02",
+    "card_id_hash": "sha256:fedcba",
+    "user_type": "guest",
+    "deny_reason": "EXPIRED_CARD",
+    "recorded_at": "2026-08-11T03:27:11Z"
+  }
+}

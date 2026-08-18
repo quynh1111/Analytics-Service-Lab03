@@ -1,0 +1,15 @@
+{
+  "eventId": "EVT-09-access-denied-001",
+  "eventType": "access.denied",
+  "eventVersion": "v1",
+  "occurredAt": "2026-08-11T03:27:10Z",
+  "correlationId": "COR-09-access-denied-001",
+  "source": "access-gate",
+  "data": {
+    "gate_id": "GATE-01",
+    "card_id_hash": "sha256:def456",
+    "user_type": "student",
+    "deny_reason": "INVALID_PERMISSION",
+    "recorded_at": "2026-08-11T03:27:10Z"
+  }
+}

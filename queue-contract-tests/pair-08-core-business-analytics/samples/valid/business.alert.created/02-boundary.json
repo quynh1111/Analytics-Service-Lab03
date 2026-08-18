@@ -1,0 +1,15 @@
+{
+  "eventId": "EVT-08-business-alert-created-001",
+  "eventType": "business.alert.created",
+  "eventVersion": "1.0",
+  "occurredAt": "2026-08-11T03:22:00Z",
+  "correlationId": "COR-08-business-alert-created-001",
+  "source": "core-business",
+  "data": {
+    "alert_id": "ALT-002",
+    "alert_type": "SECURITY_ALERT",
+    "location": "BUILDING-B",
+    "severity": "CRITICAL",
+    "created_at": "2026-08-11T03:22:30Z"
+  }
+}

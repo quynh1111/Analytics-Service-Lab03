@@ -1,0 +1,15 @@
+{
+  "eventId": "EVT-07-camera-motion-detected-001",
+  "eventType": "camera.motion.detected",
+  "eventVersion": "1.0",
+  "occurredAt": "2026/08/11 03:20:10",
+  "correlationId": "COR-07-camera-motion-detected-001",
+  "source": "camera-stream",
+  "data": {
+    "cameraId": "CAM-A101-01",
+    "locationId": "A101",
+    "detectionId": "DET-001",
+    "confidence": 0.95,
+    "detectedAt": "2026-08-11T03:20:10Z"
+  }
+}
